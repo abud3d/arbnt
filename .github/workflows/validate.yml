@@ -27,6 +27,9 @@ jobs:
           test -s content/articles.json
           test -s app/content.php
           test -s app/seo.php
+          test -s app/site-shell.php
+          test -s section.php
+          test -s article.php
           grep -q 'Sitemap: https://arbnt.com/sitemap.xml' robots.txt
           grep -q 'https://arbnt.com/' sitemap.xml
           php -r 'json_decode(file_get_contents("content/sections.json"), true, 512, JSON_THROW_ON_ERROR); json_decode(file_get_contents("content/articles.json"), true, 512, JSON_THROW_ON_ERROR);'
