@@ -8,4 +8,3 @@ Disallow: /api/
 Disallow: /storage/
 
 Sitemap: https://arbnt.com/sitemap.xml
-Sitemap: https://arbnt.com/sitemap.php
