@@ -1,0 +1,5 @@
+[
+  {"slug":"arabic-content-that-scales","section":"ai","title_ar":"كيف نبني محتوى عربيًا قابلًا للبحث والتوسع؟","title_en":"How do we build Arabic content that scales?","excerpt_ar":"دليل تأسيسي يربط بين جودة المحتوى والبنية التقنية.","excerpt_en":"A foundation guide connecting content quality and technical structure.","status":"published","related":["technology","knowledge"]},
+  {"slug":"fast-web-page","section":"technology","title_ar":"من الفكرة إلى صفحة ويب سريعة","title_en":"From idea to a fast web page","excerpt_ar":"خطوات عملية لبناء صفحات واضحة وسهلة الاستخدام.","excerpt_en":"Practical steps for clear, usable pages.","status":"published","related":["open-source","ai"]},
+  {"slug":"arabic-documentation","section":"open-source","title_ar":"لماذا تحتاج المشاريع العربية إلى توثيق أفضل؟","title_en":"Why Arabic projects need better documentation","excerpt_ar":"التوثيق يجعل المعرفة قابلة للمشاركة والبناء عليها.","excerpt_en":"Documentation makes knowledge shareable and buildable.","status":"published","related":["knowledge","technology"]}
+]
