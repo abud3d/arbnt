@@ -1,3 +1,8 @@
+## 0.8.0
+
+- Added a dynamic sitemap generated from published sections and articles.
+- Added Arabic and English section and article URLs to the generated sitemap.
+
 ## 0.7.2
 
 - Corrected the linked attribution to «تطوير تقانة» at tqanh.com.
