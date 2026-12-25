@@ -1,7 +1,7 @@
 name: Validate ARBNT
 on:
   push:
-    branches: [main]
+    branches: [main, arabnt]
   workflow_dispatch:
 jobs:
   syntax:
@@ -19,6 +19,12 @@ jobs:
       - name: JavaScript syntax checks
         run: |
           find . -type f -name '*.js' -not -path './.git/*' -print0 | xargs -0 -n1 node --check
+      - name: SEO foundation files
+        run: |
+          test -s robots.txt
+          test -s sitemap.xml
+          grep -q 'Sitemap: https://arbnt.com/sitemap.xml' robots.txt
+          grep -q 'https://arbnt.com/' sitemap.xml
       - name: Essential files
         run: |
           test -f index.html
