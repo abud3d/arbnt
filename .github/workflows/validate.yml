@@ -37,7 +37,7 @@ jobs:
           test -s article.php
           grep -q 'Sitemap: https://arbnt.com/sitemap.xml' robots.txt
           grep -q 'https://arbnt.com/' sitemap.xml
-          php -r '$a=json_decode(file_get_contents("content/articles.json"), true, 512, JSON_THROW_ON_ERROR); foreach($a as $item){if(empty($item["body_ar"])||empty($item["body_en"])||empty($item["tags"])) exit(1);}'
+          php -r '$a=json_decode(file_get_contents("content/articles.json"), true, 512, JSON_THROW_ON_ERROR); foreach($a as $item){if(empty($item["body_ar"])||empty($item["body_en"])||empty($item["tags"])) exit(1);} $s=json_decode(file_get_contents("content/sections.json"), true, 512, JSON_THROW_ON_ERROR); foreach($s as $item){if(empty($item["intro_ar"])||empty($item["intro_en"])||empty($item["keywords_ar"])||empty($item["faqs_ar"])) exit(1);}'
       - name: Essential files
         run: |
           test -f index.html
