@@ -13,7 +13,8 @@ function arbnt_seo(array $data): array {
         'og:title' => $title,
         'og:description' => $description,
         'og:url' => $url,
-        'robots' => ($data['indexable'] ?? true) ? 'index,follow,max-image-preview:large' : 'noindex,nofollow'
+        'robots' => ($data['indexable'] ?? true) ? 'index,follow,max-image-preview:large' : 'noindex,nofollow',
+        'type' => (string) ($data['type'] ?? 'website')
     ];
 }
 
