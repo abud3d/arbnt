@@ -12,4 +12,4 @@ $other=$lang==='en'?'ar':'en';echo '<p><a href="section.php?slug='.rawurlencode(
 if($keywords){echo '<p>';foreach($keywords as $keyword)echo '<span class="muted">#'.arbnt_escape((string)$keyword).' </span>';echo '</p>';}
 echo '<h2>'.($lang==='en'?'Articles in this section':'مقالات هذا القسم').'</h2><div class="grid">';foreach($articles as $article){$title=arbnt_locale_value($article,'title',$lang);$excerpt=arbnt_locale_value($article,'excerpt',$lang);echo '<a class="card" href="article.php?slug='.rawurlencode((string)$article['slug']).'&lang='.$lang.'"><strong>'.arbnt_escape($title).'</strong><p class="muted">'.arbnt_escape($excerpt).'</p></a>';}if(!$articles)echo '<p class="muted">'.($lang==='en'?'No published articles yet.':'لا توجد مقالات منشورة بعد.').'</p>';echo '</div>';
 if($faqs){echo '<h2>'.($lang==='en'?'Frequently asked questions':'أسئلة شائعة').'</h2>';foreach($faqs as $faq){echo '<h3>'.arbnt_escape((string)($faq[0]??'')).'</h3><p>'.arbnt_escape((string)($faq[1]??'')).'</p>';}}
-echo '</section>';arbnt_shell_end();
+echo '</section>';arbnt_shell_end($lang);
