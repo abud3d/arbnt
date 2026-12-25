@@ -3,4 +3,11 @@
   <url><loc>https://arbnt.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://arbnt.com/community.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://arbnt.com/communities.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://arbnt.com/section.php?slug=ai&amp;lang=ar</loc><priority>0.8</priority></url>
+  <url><loc>https://arbnt.com/section.php?slug=technology&amp;lang=ar</loc><priority>0.8</priority></url>
+  <url><loc>https://arbnt.com/section.php?slug=knowledge&amp;lang=ar</loc><priority>0.8</priority></url>
+  <url><loc>https://arbnt.com/section.php?slug=open-source&amp;lang=ar</loc><priority>0.8</priority></url>
+  <url><loc>https://arbnt.com/article.php?slug=arabic-content-that-scales&amp;lang=ar</loc><priority>0.7</priority></url>
+  <url><loc>https://arbnt.com/article.php?slug=fast-web-page&amp;lang=ar</loc><priority>0.7</priority></url>
+  <url><loc>https://arbnt.com/article.php?slug=arabic-documentation&amp;lang=ar</loc><priority>0.7</priority></url>
 </urlset>
