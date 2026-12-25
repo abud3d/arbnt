@@ -1,5 +1,458 @@
 [
-  {"slug":"arabic-content-that-scales","section":"ai","title_ar":"كيف نبني محتوى عربيًا قابلًا للبحث والتوسع؟","title_en":"How do we build Arabic content that scales?","excerpt_ar":"دليل تأسيسي يربط بين جودة المحتوى والبنية التقنية.","excerpt_en":"A foundation guide connecting content quality and technical structure.","body_ar":"ابدأ بسؤال واضح يجيب عنه المقال، ثم قسم الإجابة إلى عناوين قصيرة ومعلومات قابلة للفهم. اجعل لكل مقال قسمًا واضحًا وروابط لمقالات تكمل الفكرة. بهذه الطريقة يستفيد القارئ وتتعرف محركات البحث على علاقة المحتوى ببعضه.","body_en":"Start with a clear question, then divide the answer into short headings and useful information. Give every article a clear section and links to articles that extend the idea. This helps readers and search engines understand how the content is connected.","tags":["محتوى عربي","SEO","ذكاء اصطناعي"],"status":"published","related":["technology","knowledge"]},
-  {"slug":"fast-web-page","section":"technology","title_ar":"من الفكرة إلى صفحة ويب سريعة","title_en":"From idea to a fast web page","excerpt_ar":"خطوات عملية لبناء صفحات واضحة وسهلة الاستخدام.","excerpt_en":"Practical steps for clear, usable pages.","body_ar":"الصفحة الجيدة تبدأ بهيكل واضح: عنوان واحد، وصف مختصر، محتوى مفيد، وروابط داخلية تساعد على الانتقال. قلل الملفات غير الضرورية، استخدم HTML دلاليًا، واجعل الصفحة قابلة للاستخدام على الهاتف قبل إضافة المؤثرات.","body_en":"A good page starts with a clear structure: one title, a concise description, useful content, and internal links that guide visitors. Reduce unnecessary files, use semantic HTML, and make the page mobile friendly before adding effects.","tags":["تطوير ويب","أداء","HTML"],"status":"published","related":["open-source","ai"]},
-  {"slug":"arabic-documentation","section":"open-source","title_ar":"لماذا تحتاج المشاريع العربية إلى توثيق أفضل؟","title_en":"Why Arabic projects need better documentation","excerpt_ar":"التوثيق يجعل المعرفة قابلة للمشاركة والبناء عليها.","excerpt_en":"Documentation makes knowledge shareable and buildable.","body_ar":"التوثيق يشرح هدف المشروع وطريقة استخدامه وحدوده. اكتب المعلومات بلغة مباشرة، واربط كل مفهوم بالصفحة أو المقال الذي يشرحه. التحديث المستمر للتوثيق يقلل الأسئلة المتكررة ويجعل المشروع أسهل للمساهمة.","body_en":"Documentation explains a project's purpose, usage, and limits. Use direct language and link each concept to the page or article that explains it. Keeping documentation current reduces repeated questions and makes contribution easier.","tags":["مصدر مفتوح","توثيق","مشاريع عربية"],"status":"published","related":["knowledge","technology"]}
+  {
+    "slug": "arabic-content-that-scales",
+    "section": "ai",
+    "title_ar": "كيف نبني محتوى عربيًا قابلًا للبحث والتوسع؟",
+    "title_en": "How to build Arabic content that scales",
+    "excerpt_ar": "دليل عملي لبناء صفحة مفيدة وتنظيمها وربطها ببقية محتوى الموقع.",
+    "excerpt_en": "A practical guide to useful pages, clear structure, and internal links.",
+    "body_ar": "ابدأ بسؤال واحد واضح يجيب عنه المقال، ثم عرّف المصطلحات التي قد تربك القارئ. اجعل المقدمة تشرح النتيجة التي سيصل إليها القارئ بدل تكرار كلمات مفتاحية عامة.\n\nقسّم الإجابة إلى عناوين مرتبة وفقرات قصيرة، وأضف مثالًا واقعيًا أو خطوات تطبيقية. اربط المقال بصفحة قسمه وبمقالين يقدمان خطوة سابقة أو لاحقة.\n\nقبل النشر راجع صحة المعلومات والروابط والعنوان والوصف. المحتوى الذي يفيد القارئ ويجيب عن حاجته بوضوح هو الأساس الذي يساعد محركات البحث على فهم الصفحة.",
+    "body_en": "Start with one clear question and define terms that may confuse readers. Make the introduction explain what readers will learn instead of repeating generic keywords.\n\nOrganize the answer with descriptive headings, short paragraphs, and a practical example. Link the article to its section and to related pages that provide a next step.\n\nBefore publishing, review facts, links, title, and description. Useful content that answers a real need gives search engines a clearer page to understand.",
+    "tags": [
+      "محتوى عربي",
+      "كتابة ويب",
+      "SEO"
+    ],
+    "status": "published",
+    "related": [
+      "ai"
+    ]
+  },
+  {
+    "slug": "ai-workflows-for-beginners",
+    "section": "ai",
+    "title_ar": "كيف تصمم سير عمل ذكيًا باستخدام أدوات الذكاء الاصطناعي؟",
+    "title_en": "How to design an AI-assisted workflow",
+    "excerpt_ar": "خطوات لاختيار مهمة مناسبة وتقسيمها والتحقق من مخرجات أدوات الذكاء الاصطناعي.",
+    "excerpt_en": "Choose a task, break it down, and verify the output of AI tools.",
+    "body_ar": "ابدأ بمهمة متكررة ومحددة مثل تلخيص ملاحظات أو ترتيب مسودة. اكتب ما يدخل إلى العملية وما النتيجة المطلوبة، ولا تبدأ بأتمتة مهمة لا تستطيع تقييمها.\n\nقسّم العمل إلى خطوات صغيرة: تجهيز المدخلات، طلب نتيجة محددة، ثم مراجعة الناتج. أعط الأداة سياقًا كافيًا، لكن احذف البيانات الخاصة أو الحساسة.\n\nاختبر السير على أمثلة مختلفة وسجل الأخطاء التي تتكرر. احتفظ بمراجعة بشرية للحقائق والقرارات المهمة، وعدّل التعليمات عند تغير المهمة.",
+    "body_en": "Start with a narrow, repeated task such as summarizing notes or organizing a draft. Define the input and expected result before automating work you cannot evaluate.\n\nBreak the workflow into small steps: prepare inputs, request a specific output, and review the result. Provide useful context while removing private or sensitive data.\n\nTest varied examples and record recurring errors. Keep human review for facts and important decisions, and update instructions when the task changes.",
+    "tags": [
+      "ذكاء اصطناعي",
+      "أتمتة",
+      "مراجعة"
+    ],
+    "status": "published",
+    "related": [
+      "ai"
+    ]
+  },
+  {
+    "slug": "responsible-ai-use",
+    "section": "ai",
+    "title_ar": "كيف تستخدم الذكاء الاصطناعي بمسؤولية؟",
+    "title_en": "How to use AI responsibly",
+    "excerpt_ar": "مبادئ للتحقق من النتائج وحماية البيانات وتوضيح حدود الاستخدام.",
+    "excerpt_en": "Principles for checking outputs, protecting data, and understanding limits.",
+    "body_ar": "تعامل مع إجابة الأداة كنقطة بداية تحتاج إلى مراجعة. قد تبدو النتيجة واثقة رغم احتوائها على خطأ أو نقص في السياق.\n\nتحقق من المعلومات المهمة بالرجوع إلى مصادر موثوقة، وميّز بين الرأي والبيانات. لا ترفع معلومات سرية أو بيانات أشخاص إلى خدمة لم تتأكد من طريقة تعاملها معها.\n\nاستخدم الأداة لدعم التفكير لا لإلغاء مسؤولية صاحب القرار. وضح متى استعنت بمخرجات مولدة إذا كان ذلك مهمًا للقارئ أو للعمل.",
+    "body_en": "Treat an AI response as a starting point that requires review. A confident answer may still be wrong or miss context.\n\nVerify important claims with reliable sources and distinguish opinion from evidence. Do not upload confidential or personal information to a service unless you understand how it handles that data.\n\nUse AI to support judgment rather than remove responsibility. Disclose generated assistance when it matters to readers or the work.",
+    "tags": [
+      "ذكاء اصطناعي",
+      "خصوصية",
+      "تحقق"
+    ],
+    "status": "published",
+    "related": [
+      "ai"
+    ]
+  },
+  {
+    "slug": "fast-web-page",
+    "section": "technology",
+    "title_ar": "من الفكرة إلى صفحة ويب سريعة",
+    "title_en": "From idea to a fast web page",
+    "excerpt_ar": "طريقة عملية لتحويل هدف الصفحة إلى واجهة مفهومة وسريعة على مختلف الأجهزة.",
+    "excerpt_en": "Turn a page goal into an understandable, fast interface across devices.",
+    "body_ar": "حدد أولًا ما الذي ينبغي أن ينجزه الزائر في الصفحة، ثم رتب المحتوى حول هذا الهدف. استخدم عنوانًا رئيسيًا واضحًا، وأقسامًا قصيرة، وروابط تصف وجهتها.\n\nابدأ ببنية HTML دلالية قبل إضافة التنسيق. اضبط عرض المحتوى للجوال، واستخدم صورًا بأبعاد مناسبة، وقلل الخطوط والملفات غير الضرورية.\n\nاختبر الصفحة على شاشة صغيرة واتصال بطيء، ثم راقب التحميل والتفاعل. السرعة لا تأتي من مؤثرات كثيرة؛ غالبًا تتحسن عندما تحذف ما لا يخدم المستخدم.",
+    "body_en": "First decide what visitors should accomplish, then organize content around that goal. Use one clear main heading, short sections, and links that describe their destination.\n\nStart with semantic HTML before styling. Fit content to mobile screens, size images appropriately, and limit unnecessary fonts and files.\n\nTest on a small screen and slow connection, then review loading and interaction. Speed rarely comes from more effects; it often improves when unnecessary work is removed.",
+    "tags": [
+      "تطوير ويب",
+      "أداء",
+      "HTML"
+    ],
+    "status": "published",
+    "related": [
+      "technology"
+    ]
+  },
+  {
+    "slug": "responsive-layout-basics",
+    "section": "technology",
+    "title_ar": "كيف تبني تخطيطًا متجاوبًا لمواقع الجوال؟",
+    "title_en": "How to build a responsive mobile layout",
+    "excerpt_ar": "مبادئ عملية لتخطيط يتكيف مع الشاشة دون إخفاء المحتوى أو إرباك التصفح.",
+    "excerpt_en": "Practical layout principles that adapt without hiding content or navigation.",
+    "body_ar": "ابدأ بتخطيط عمود واحد يقرأ بسهولة على الهاتف. استخدم وحدات مرنة وحدود عرض مناسبة بدل افتراض أن الزائر يستخدم شاشة كبيرة.\n\nاجعل القوائم والأزرار قابلة للمس، وحافظ على تباين النصوص، ولا تعتمد على تمرير أفقي لقراءة المحتوى. يمكن للشبكات أن تنتقل تدريجيًا إلى أعمدة أكثر عند اتساع المساحة.\n\nاختبر أحجامًا مختلفة واتجاهي الشاشة. راقب التفاف العناوين، وحجم الصور، ومكان الأزرار حتى لا يضطر الزائر إلى تكبير الصفحة.",
+    "body_en": "Begin with a single column that reads comfortably on a phone. Use flexible units and sensible content widths instead of assuming a large screen.\n\nMake menus and buttons easy to tap, maintain text contrast, and avoid horizontal scrolling for reading. Grids can add columns as available space grows.\n\nTest different viewport sizes and orientations. Check heading wraps, image sizing, and button placement so visitors do not need to zoom.",
+    "tags": [
+      "تطوير ويب",
+      "جوال",
+      "تصميم"
+    ],
+    "status": "published",
+    "related": [
+      "technology"
+    ]
+  },
+  {
+    "slug": "web-performance-checklist",
+    "section": "technology",
+    "title_ar": "قائمة عملية لتحسين أداء الموقع",
+    "title_en": "A practical website performance checklist",
+    "excerpt_ar": "خطوات مراجعة الصور والملفات والتخطيط لتقليل الانتظار وتحسين الاستخدام.",
+    "excerpt_en": "Review images, files, and layout to reduce waiting and improve usability.",
+    "body_ar": "ابدأ بقياس الصفحة بدل التخمين، وحدد العنصر الذي يسبب أكبر تأخير. الصور الكبيرة والملفات غير المستخدمة من الأسباب الشائعة لبطء التحميل.\n\nاستخدم صيغ صور مناسبة وأبعادًا مطابقة للمساحة المعروضة. حمّل المحتوى غير الضروري عند الحاجة، وتجنب تشغيل نصوص كثيرة قبل أن يستطيع المستخدم قراءة الصفحة.\n\nبعد كل تعديل أعد القياس على اتصال وجهاز واقعيين. سجل ما تغير، وتأكد أن تحسين السرعة لم يضعف وضوح المحتوى أو إمكانية الوصول.",
+    "body_en": "Measure the page before guessing, and identify the largest source of delay. Large images and unused files commonly slow loading.\n\nUse suitable image formats and dimensions that match their displayed size. Defer nonessential content and avoid running unnecessary scripts before the page can be read.\n\nMeasure again after each change on realistic devices and connections. Record results and ensure performance work does not reduce clarity or accessibility.",
+    "tags": [
+      "أداء مواقع",
+      "صور",
+      "تطوير ويب"
+    ],
+    "status": "published",
+    "related": [
+      "technology"
+    ]
+  },
+  {
+    "slug": "technical-terms-in-arabic",
+    "section": "knowledge",
+    "title_ar": "كيف تشرح المصطلحات التقنية بالعربية؟",
+    "title_en": "How to explain technical terms in Arabic",
+    "excerpt_ar": "أسلوب يساعد على تعريف المصطلح وشرح استخدامه دون التضحية بالدقة.",
+    "excerpt_en": "Define technical terms clearly without losing accuracy.",
+    "body_ar": "ابدأ بتعريف قصير يجيب عن سؤال: ما الشيء وما فائدته؟ أضف المقابل الإنجليزي عند الحاجة، ثم استخدم المصطلح العربي نفسه باستمرار.\n\nاشرح الفكرة بمثال قريب من تجربة القارئ، واذكر الفرق بينها وبين مفهوم مشابه إذا كان الخلط شائعًا. تجنب ترجمة حرفية تجعل المعنى أصعب من المصطلح الأصلي.\n\nاربط التعريف بمقال أعمق أو مثال تطبيقي. وراجع المصطلح مع مختص عندما تكون له دلالة تقنية دقيقة أو استخدامات متعددة.",
+    "body_en": "Begin with a short definition that explains what the concept is and why it matters. Include the English term when helpful, then use the Arabic term consistently.\n\nExplain the idea with a familiar example and distinguish it from a related concept when confusion is common. Avoid literal translations that make the meaning harder than the original term.\n\nLink the definition to a deeper article or practical example. Ask a subject expert to review terms with precise or multiple technical meanings.",
+    "tags": [
+      "معرفة عربية",
+      "مصطلحات تقنية",
+      "لغة"
+    ],
+    "status": "published",
+    "related": [
+      "knowledge"
+    ]
+  },
+  {
+    "slug": "verify-online-information",
+    "section": "knowledge",
+    "title_ar": "كيف تتحقق من صحة المعلومات المنشورة؟",
+    "title_en": "How to verify information found online",
+    "excerpt_ar": "خطوات عملية لمراجعة المصدر والتاريخ والسياق قبل مشاركة المعلومة.",
+    "excerpt_en": "Check sources, dates, and context before sharing information.",
+    "body_ar": "ابدأ بتحديد الادعاء بدقة، ثم ابحث عن الجهة التي نشرته أول مرة. قد تنقل صفحات كثيرة خبرًا واحدًا عن مصدر غير موضح، لذلك لا يكفي عدد النتائج.\n\nراجع تاريخ النشر والسياق والبيانات التي يستند إليها الادعاء. قارن مع مصدر مستقل أو جهة رسمية عندما يكون الموضوع حساسًا أو متغيرًا.\n\nإذا لم تستطع تأكيد المعلومة، صفها بأنها غير مؤكدة ولا تحول الاحتمال إلى حقيقة. أضف رابط المصدر عند مشاركة المعلومة ليسهل على القارئ مراجعتها.",
+    "body_en": "State the claim precisely, then find the original source. Many pages may repeat one report without identifying its origin, so the number of results is not enough.\n\nReview publication dates, context, and supporting evidence. Compare with an independent or official source when the subject is sensitive or changes quickly.\n\nIf you cannot confirm a claim, label it uncertain instead of presenting a guess as fact. Include source links so readers can check it themselves.",
+    "tags": [
+      "تحقق",
+      "مصادر",
+      "معرفة"
+    ],
+    "status": "published",
+    "related": [
+      "knowledge"
+    ]
+  },
+  {
+    "slug": "build-a-knowledge-map",
+    "section": "knowledge",
+    "title_ar": "كيف تنشئ خريطة معرفة لموضوع واسع؟",
+    "title_en": "How to create a knowledge map for a broad topic",
+    "excerpt_ar": "حوّل الموضوع الكبير إلى أسئلة وصفحات مترابطة يسهل استكشافها.",
+    "excerpt_en": "Turn a broad subject into connected questions and pages.",
+    "body_ar": "ابدأ بتحديد حدود الموضوع والجمهور الذي تريد مساعدته. اكتب الأسئلة الأساسية التي تظهر قبل تعلم الموضوع وأثناءه وبعده.\n\nاجمع الأسئلة في مجموعات مثل التعريفات، خطوات التطبيق، الأدوات، والمشكلات الشائعة. اجعل لكل مجموعة صفحة قسم، ثم اربط المقالات التي تشرح التفاصيل.\n\nراجع الخريطة من منظور قارئ جديد: هل يعرف أين يبدأ؟ هل يجد خطوة تالية؟ حدّث الروابط والعناوين كلما أضيف محتوى أو تغيرت المعلومات.",
+    "body_en": "Define the subject boundaries and the audience you want to help. List questions that arise before, during, and after learning the topic.\n\nGroup questions into definitions, practical steps, tools, and common problems. Give each group a section page and link articles that explain details.\n\nReview the map as a new reader: is there a clear starting point and next step? Update links and labels as content or facts change.",
+    "tags": [
+      "معرفة عربية",
+      "تنظيم محتوى",
+      "روابط داخلية"
+    ],
+    "status": "published",
+    "related": [
+      "knowledge"
+    ]
+  },
+  {
+    "slug": "write-a-good-community-question",
+    "section": "communities",
+    "title_ar": "كيف تكتب سؤالًا مفيدًا في مجتمع عربي؟",
+    "title_en": "How to ask a useful question in an Arab community",
+    "excerpt_ar": "صياغة تساعد الأعضاء على فهم المشكلة وتقديم إجابات عملية.",
+    "excerpt_en": "Describe a problem clearly so members can offer practical answers.",
+    "body_ar": "اكتب عنوانًا يصف السؤال بدل عبارات عامة مثل «مساعدة عاجلة». اشرح الخلفية التي يحتاجها الآخرون لفهم الموقف، وحدد ما تريد الوصول إليه.\n\nاذكر ما جربته والنتيجة التي ظهرت، وأضف معلومات غير حساسة تساعد على إعادة المشكلة. إذا كان السؤال تقنيًا، قدم رسالة الخطأ أو خطوات حدوثها.\n\nتابع الردود بأدب، ووضح ما إذا نجح الحل. هذا يجعل الإجابة مفيدة للعضو التالي الذي يبحث عن المشكلة نفسها.",
+    "body_en": "Use a title that describes the question instead of a vague phrase such as “urgent help.” Explain the context members need and state what you want to achieve.\n\nMention what you tried and what happened, and include non-sensitive details that help reproduce the issue. For technical questions, share the error and steps that trigger it.\n\nFollow up respectfully and say whether a solution worked. This makes the answer useful to the next person with the same problem.",
+    "tags": [
+      "مجتمع عربي",
+      "أسئلة وأجوبة",
+      "تواصل"
+    ],
+    "status": "published",
+    "related": [
+      "communities"
+    ]
+  },
+  {
+    "slug": "community-guidelines-that-work",
+    "section": "communities",
+    "title_ar": "كيف تضع قواعد واضحة لمجتمع رقمي؟",
+    "title_en": "How to set clear rules for a digital community",
+    "excerpt_ar": "قواعد بسيطة تحمي الحوار وتوضح توقعات المشاركة والإشراف.",
+    "excerpt_en": "Simple rules that protect discussion and clarify moderation.",
+    "body_ar": "اشرح هدف المجتمع ونوع المشاركات التي تساعد أعضاءه. اجعل القواعد قصيرة ومحددة، مثل منع الإساءة وطلب ذكر المصادر عند نقل معلومات.\n\nوضح كيف يبلغ الأعضاء عن مشكلة وكيف يتعامل المشرفون معها. يفيد نشر خطوات الإشراف في تقليل الالتباس، خصوصًا عند حذف المحتوى أو تقييد الحسابات.\n\nراجع القواعد مع نمو المجتمع، واطلب ملاحظات الأعضاء. يجب أن تطبق القواعد على الجميع بالمعيار نفسه وأن تتيح مساحة للاعتراض المحترم.",
+    "body_en": "Explain the community purpose and the kinds of posts that help its members. Keep rules short and specific, such as prohibiting abuse and asking for sources when sharing claims.\n\nExplain how members report a problem and how moderators respond. Clear moderation steps reduce confusion, especially when content is removed or accounts are limited.\n\nReview rules as the community grows and invite feedback. Apply standards consistently and leave room for respectful appeals.",
+    "tags": [
+      "مجتمع عربي",
+      "إشراف",
+      "قواعد"
+    ],
+    "status": "published",
+    "related": [
+      "communities"
+    ]
+  },
+  {
+    "slug": "make-online-discussions-accessible",
+    "section": "communities",
+    "title_ar": "كيف تجعل النقاشات الرقمية أكثر شمولًا؟",
+    "title_en": "How to make online discussions more inclusive",
+    "excerpt_ar": "أساليب كتابة وتنظيم تجعل المشاركة أوضح لمختلف الأعضاء.",
+    "excerpt_en": "Writing and moderation practices that make participation clearer.",
+    "body_ar": "استخدم لغة مباشرة وعناوين توضح الموضوع، وفسر الاختصارات عند أول ظهورها. لا تفترض أن كل مشارك يعرف خلفية النقاش أو الأدوات المستخدمة.\n\nأضف وصفًا نصيًا للصور والمخططات، وتجنب الاعتماد على اللون وحده لشرح معنى. اجعل الروابط واضحة بدل عبارات مبهمة مثل «اضغط هنا».\n\nشجع الاختلاف المهذب وأوقف الهجوم الشخصي مبكرًا. عندما تكون المشاركة أسهل والفكرة مفهومة، يستفيد المجتمع من خبرات أوسع.",
+    "body_en": "Use direct language and descriptive headings, and explain abbreviations the first time they appear. Do not assume every participant knows the discussion history or tools.\n\nAdd text descriptions for images and diagrams, and do not use color alone to convey meaning. Make links descriptive rather than using vague labels.\n\nEncourage respectful disagreement and address personal attacks early. Clear, accessible participation lets the community benefit from a wider range of experience.",
+    "tags": [
+      "مجتمع عربي",
+      "إمكانية الوصول",
+      "نقاش"
+    ],
+    "status": "published",
+    "related": [
+      "communities"
+    ]
+  },
+  {
+    "slug": "validate-a-digital-business-idea",
+    "section": "business",
+    "title_ar": "كيف تختبر فكرة مشروع رقمي قبل بنائها؟",
+    "title_en": "How to test a digital business idea before building it",
+    "excerpt_ar": "تعلم كيف تتحقق من المشكلة والجمهور بأقل تجربة عملية ممكنة.",
+    "excerpt_en": "Test the problem and audience with a small practical experiment.",
+    "body_ar": "اكتب المشكلة التي تريد حلها ومن يواجهها، ثم تحدث مع أشخاص من الفئة المستهدفة. اسأل عن تجربتهم الحالية بدل سؤالهم إن كانوا يحبون الفكرة فقط.\n\nصمم اختبارًا صغيرًا مثل صفحة تعريف أو نموذج أولي يوضح الحل. حدد مسبقًا ما الذي سيعد إشارة اهتمام حقيقية، مثل إكمال مهمة أو طلب متابعة.\n\nاجمع النتائج دون مبالغة في تفسير عدد قليل من الردود. استخدم ما تعلمته لتحسين الفكرة أو تضييق الجمهور قبل الاستثمار في بناء كامل.",
+    "body_en": "Describe the problem and who experiences it, then talk with people in that audience. Ask about their current behavior instead of only asking whether they like your idea.\n\nCreate a small test such as a landing page or prototype that demonstrates the solution. Decide in advance what counts as meaningful interest, such as completing a task or requesting follow-up.\n\nCollect results without overinterpreting a few responses. Use what you learn to refine the idea or audience before investing in a full build.",
+    "tags": [
+      "مشروع رقمي",
+      "ريادة أعمال",
+      "اختبار"
+    ],
+    "status": "published",
+    "related": [
+      "business"
+    ]
+  },
+  {
+    "slug": "choose-useful-product-metrics",
+    "section": "business",
+    "title_ar": "ما المؤشرات التي تساعدك على فهم نمو المنتج؟",
+    "title_en": "Which metrics help you understand product growth",
+    "excerpt_ar": "اختر مؤشرات مرتبطة بقيمة المنتج بدل مطاردة أرقام لا تفسر سلوك المستخدم.",
+    "excerpt_en": "Choose measures tied to product value instead of vanity numbers.",
+    "body_ar": "ابدأ بتحديد القيمة التي يقدمها المنتج للمستخدم، ثم اختر مؤشرًا يقيس وصوله إلى هذه القيمة. عدد الزيارات وحده لا يوضح إن كان الزائر قد أنجز ما يحتاجه.\n\nراقب مؤشرات مثل إكمال المهمة والعودة للاستخدام ونجاح التسجيل، مع تقسيم النتائج حسب نوع المستخدم أو مصدر الزيارة عند الحاجة. احمِ خصوصية المستخدم ولا تجمع بيانات لا تحتاجها.\n\nاكتب تعريف كل مؤشر وطريقة حسابه وفترة القياس. قارن النتائج عبر الزمن مع الانتباه للمواسم والتغييرات التي قد تفسر الارتفاع أو الانخفاض.",
+    "body_en": "Define the value your product gives users, then choose a measure that reflects whether they reach it. Visits alone do not show whether people accomplished what they needed.\n\nTrack measures such as task completion, return usage, and successful onboarding. Segment results when useful, protect privacy, and avoid collecting data you do not need.\n\nDocument each metric, its formula, and measurement period. Compare changes over time while considering seasonality and product updates that may explain them.",
+    "tags": [
+      "منتج رقمي",
+      "تحليلات",
+      "نمو"
+    ],
+    "status": "published",
+    "related": [
+      "business"
+    ]
+  },
+  {
+    "slug": "write-a-clear-service-page",
+    "section": "business",
+    "title_ar": "كيف تكتب صفحة خدمة تبني الثقة؟",
+    "title_en": "How to write a service page that builds trust",
+    "excerpt_ar": "وضح لمن تناسب الخدمة وماذا تشمل وكيف يبدأ التواصل دون وعود مبالغ فيها.",
+    "excerpt_en": "Explain who the service is for, what it includes, and how to start.",
+    "body_ar": "ابدأ بوصف الحاجة التي تساعد الخدمة على معالجتها، ثم وضح لمن تناسب ولمن قد لا تناسب. استخدم كلمات يفهمها العميل بدل المصطلحات الداخلية.\n\nاشرح ما تتضمنه الخدمة والخطوات المتوقعة والمدة إذا كانت معلومة. لا تضمن نتائج تعتمد على عوامل خارجية، واذكر الحدود أو الشروط بوضوح.\n\nأضف أمثلة قابلة للتحقق وطريقة تواصل بسيطة. راجع الصفحة دوريًا حتى تعكس الخدمة الفعلية والأسئلة التي يطرحها العملاء.",
+    "body_en": "Describe the need the service addresses, then explain who it suits and who it may not suit. Use language customers understand rather than internal jargon.\n\nExplain what is included, the expected steps, and timing when known. Avoid guarantees that depend on external factors and state limits clearly.\n\nAdd verifiable examples and a simple contact path. Review the page regularly so it reflects the real service and customer questions.",
+    "tags": [
+      "خدمة رقمية",
+      "محتوى أعمال",
+      "ثقة"
+    ],
+    "status": "published",
+    "related": [
+      "business"
+    ]
+  },
+  {
+    "slug": "arabic-documentation",
+    "section": "open-source",
+    "title_ar": "لماذا تحتاج المشاريع العربية إلى توثيق أفضل؟",
+    "title_en": "Why Arabic projects need better documentation",
+    "excerpt_ar": "دليل لبناء توثيق يشرح التشغيل والمساهمة وحدود المشروع.",
+    "excerpt_en": "Build documentation that explains setup, contribution, and project limits.",
+    "body_ar": "ابدأ بتوضيح غرض المشروع والجمهور الذي يستخدمه. أضف متطلبات التشغيل وخطوات التثبيت والأوامر التي يستطيع القارئ تجربتها.\n\nقسّم التوثيق إلى بداية سريعة وإعداد واستخدام وأسئلة شائعة ومساهمة. اشرح النتيجة المتوقعة لكل خطوة، واربط المصطلحات بالمقالات التي توضحها.\n\nراجع الأوامر والروابط عند كل إصدار. اذكر حدود المشروع والترخيص ومكان الإبلاغ عن مشكلة حتى لا يضطر المستخدم إلى استنتاج معلومات مهمة من الشيفرة وحدها.",
+    "body_en": "Explain the project purpose and intended users. Include requirements, setup steps, and commands readers can try.\n\nOrganize documentation into a quick start, configuration, usage, FAQs, and contribution guide. Explain expected results and link terms to useful articles.\n\nReview commands and links with each release. State project limits, license, and issue reporting paths so users do not have to infer important details from source code.",
+    "tags": [
+      "مصدر مفتوح",
+      "توثيق",
+      "مشاريع عربية"
+    ],
+    "status": "published",
+    "related": [
+      "open-source"
+    ]
+  },
+  {
+    "slug": "contribute-to-open-source",
+    "section": "open-source",
+    "title_ar": "كيف تبدأ المساهمة في مشروع مفتوح المصدر؟",
+    "title_en": "How to start contributing to open source",
+    "excerpt_ar": "مسار واضح من قراءة تعليمات المشروع إلى اقتراح تعديل صغير.",
+    "excerpt_en": "A clear path from reading project guidance to proposing a small change.",
+    "body_ar": "اختر مشروعًا تفهم غرضه، ثم اقرأ ملف التعريف والترخيص ودليل المساهمة. ابدأ بتشغيل المشروع محليًا حتى تعرف طريقة التحقق من التغييرات.\n\nابحث عن مهمة صغيرة مثل تحسين شرح أو إصلاح مشكلة محددة. اكتب وصفًا يشرح ما تغير ولماذا، واتبع أسلوب المشروع في الفروع والاختبارات.\n\nتقبل المراجعة بوصفها جزءًا من التعاون، وناقش الملاحظات باحترام. لا تنسخ شيفرة لا تعرف ترخيصها، ووثق أي اعتماد جديد تضيفه.",
+    "body_en": "Choose a project whose purpose you understand, then read its overview, license, and contribution guide. Run it locally so you know how changes are checked.\n\nFind a small task, such as improving an explanation or fixing a defined issue. Describe what changed and why, and follow the project's branch and testing conventions.\n\nTreat review as part of collaboration and respond respectfully. Do not copy code with an unknown license, and document any new dependency.",
+    "tags": [
+      "مصدر مفتوح",
+      "GitHub",
+      "مساهمة"
+    ],
+    "status": "published",
+    "related": [
+      "open-source"
+    ]
+  },
+  {
+    "slug": "understand-software-licenses",
+    "section": "open-source",
+    "title_ar": "كيف تفهم ترخيص البرمجيات قبل إعادة استخدامها؟",
+    "title_en": "How to understand a software license before reuse",
+    "excerpt_ar": "تحقق من شروط الاستخدام والإسناد والتوزيع قبل إدخال شيفرة إلى مشروعك.",
+    "excerpt_en": "Check use, attribution, and distribution terms before reuse.",
+    "body_ar": "حدد الترخيص المرفق بالمشروع أو الملف الذي تريد استخدامه. لا تفترض أن وجود الشيفرة علنًا يعني أنها بلا شروط أو أن كل الملفات تحمل الترخيص نفسه.\n\nاقرأ المتطلبات المتعلقة بالإسناد وإعادة التوزيع والتعديلات، وسجل المصدر والإصدار الذي أخذت منه المادة. تحقق من تراخيص المكتبات التابعة أيضًا.\n\nإذا كان الاستخدام تجاريًا أو كانت الالتزامات غير واضحة، اطلب مراجعة قانونية مناسبة. هذا شرح تعليمي عام ولا يحل محل استشارة مختص.",
+    "body_en": "Find the license attached to the project or file you want to reuse. Publicly visible code is not automatically unrestricted, and files may have different terms.\n\nReview attribution, redistribution, and modification requirements, and record the source and version. Check licenses of dependencies as well.\n\nFor commercial use or unclear obligations, seek appropriate legal review. This is general education and does not replace professional advice.",
+    "tags": [
+      "مصدر مفتوح",
+      "ترخيص",
+      "شيفرة"
+    ],
+    "status": "published",
+    "related": [
+      "open-source"
+    ]
+  },
+  {
+    "slug": "research-an-arab-country",
+    "section": "arab-world",
+    "title_ar": "كيف تبحث عن معلومات موثوقة عن دولة عربية؟",
+    "title_en": "How to research reliable information about an Arab country",
+    "excerpt_ar": "طريقة لتحديد السؤال واختيار المصادر الرسمية ومراجعة تاريخ المعلومات.",
+    "excerpt_en": "Define a question, find official sources, and check information dates.",
+    "body_ar": "حدد المجال والسؤال بدل البحث عن معلومات عامة كثيرة دفعة واحدة. قد تختلف المصادر المناسبة بين السكان والاقتصاد والتعليم والثقافة.\n\nابدأ بالجهات الحكومية أو المؤسسات الدولية المختصة، ثم قارن تعريفات المؤشرات وتواريخها. لا تقارن رقمين إذا كانا يقيسان فترتين أو منهجيتين مختلفتين.\n\nاكتب مصدر كل معلومة وتاريخ الوصول إليها، وميز بين البيانات الرسمية والتحليل. وضح ما لا تعرفه بدل تعميم نتيجة محدودة على الدولة كلها.",
+    "body_en": "Define a specific question and subject instead of searching for too much general information at once. Suitable sources differ across population, economy, education, and culture.\n\nStart with relevant government or international institutions, then compare definitions and dates. Do not compare figures measured over different periods or methods.\n\nRecord each source and access date, and distinguish official data from analysis. State what is unknown instead of generalizing a limited result to the whole country.",
+    "tags": [
+      "دول عربية",
+      "مصادر رسمية",
+      "بحث"
+    ],
+    "status": "published",
+    "related": [
+      "arab-world"
+    ]
+  },
+  {
+    "slug": "compare-country-data-carefully",
+    "section": "arab-world",
+    "title_ar": "كيف تقارن بيانات الدول العربية بطريقة عادلة؟",
+    "title_en": "How to compare Arab country data fairly",
+    "excerpt_ar": "راجع تعريف المؤشر والفترة والسياق قبل استنتاج الفروق بين الدول.",
+    "excerpt_en": "Check definitions, periods, and context before comparing countries.",
+    "body_ar": "اختر مؤشرًا واحدًا وحدد ما يقيسه بالضبط. تأكد أن البيانات من سنة متقاربة وأن طريقة الجمع والتعريف قابلة للمقارنة.\n\nاعرض الوحدة والسياق، وانتبه إلى اختلاف حجم السكان أو مستويات الأسعار عندما يؤثر ذلك في القراءة. لا تجعل ترتيبًا واحدًا حكمًا شاملًا على جودة الحياة أو التقدم.\n\nأرفق المصدر والمنهجية وحدود البيانات. المقارنة الجيدة تساعد على طرح أسئلة أدق ولا تختزل مجتمعًا متنوعًا في رقم منفرد.",
+    "body_en": "Choose one measure and define exactly what it captures. Check that data comes from comparable years and uses compatible methods.\n\nShow units and context, and account for population size or price differences when relevant. A single ranking is not a complete judgment of quality of life or progress.\n\nInclude the source, method, and data limits. Good comparison leads to better questions instead of reducing diverse societies to one number.",
+    "tags": [
+      "بيانات",
+      "دول عربية",
+      "تحقق"
+    ],
+    "status": "published",
+    "related": [
+      "arab-world"
+    ]
+  },
+  {
+    "slug": "build-a-country-profile",
+    "section": "arab-world",
+    "title_ar": "ما العناصر الأساسية لصفحة تعريف دولة؟",
+    "title_en": "What belongs in a useful country profile",
+    "excerpt_ar": "نظم معلومات الدولة في محاور واضحة مع تواريخ ومصادر قابلة للمراجعة.",
+    "excerpt_en": "Organize country information into clear, dated, reviewable sections.",
+    "body_ar": "ابدأ بمعلومات تعريفية أساسية مثل الاسم والعاصمة واللغة الرسمية، ثم وضح التاريخ الذي تعود إليه البيانات. لا تضع قيمًا متغيرة من دون تاريخ تحديث.\n\nأضف محاور جغرافية وسكانية واقتصادية وثقافية، مع روابط إلى المصادر الأصلية. قد تختلف المصادر الرسمية بحسب الموضوع، لذلك اربط كل مجموعة بالمصدر الأنسب.\n\nاستخدم وصفًا محايدًا، وابتعد عن الصور النمطية. راجع الصفحة دوريًا واحفظ سجلًا للتحديثات حتى يعرف القارئ ما تغير.",
+    "body_en": "Start with basic facts such as name, capital, and official language, then date the information. Do not show changing figures without an update date.\n\nAdd geographic, demographic, economic, and cultural topics with links to original sources. Relevant official sources may differ by subject, so link each area appropriately.\n\nUse neutral descriptions and avoid stereotypes. Review the page regularly and keep an update history so readers can see what changed.",
+    "tags": [
+      "دول عربية",
+      "معلومات",
+      "مصادر"
+    ],
+    "status": "published",
+    "related": [
+      "arab-world"
+    ]
+  },
+  {
+    "slug": "learn-arabic-through-reading",
+    "section": "culture",
+    "title_ar": "كيف تطور لغتك العربية بالقراءة اليومية؟",
+    "title_en": "How to improve Arabic through daily reading",
+    "excerpt_ar": "خطة بسيطة تجمع القراءة المنتظمة وتسجيل المفردات وفهم السياق.",
+    "excerpt_en": "A simple routine for regular reading, vocabulary, and context.",
+    "body_ar": "اختر نصوصًا تناسب مستواك وموضوعات تثير اهتمامك. ابدأ بوقت قصير ثابت، فالمداومة أهم من قراءة كمية كبيرة مرة واحدة.\n\nأثناء القراءة استنتج معنى المفردة من السياق قبل الرجوع إلى المعجم. سجل عددًا قليلًا من الكلمات واكتب بها جملة من إنشائك.\n\nأعد قراءة فقرة بعد أيام ولاحظ كيف تحسن الفهم. نوع بين المقالات والقصص والمواد الموثوقة حتى تتعرف إلى أساليب ومفردات متعددة.",
+    "body_en": "Choose texts at your level and on subjects that interest you. Start with a short, regular session; consistency matters more than reading a lot once.\n\nInfer a word from context before checking a dictionary. Record a few words and write your own sentence with each.\n\nReread a passage after a few days and notice how understanding improves. Mix articles, stories, and trusted materials to encounter varied styles and vocabulary.",
+    "tags": [
+      "لغة عربية",
+      "قراءة",
+      "تعلم"
+    ],
+    "status": "published",
+    "related": [
+      "culture"
+    ]
+  },
+  {
+    "slug": "document-cultural-history-online",
+    "section": "culture",
+    "title_ar": "كيف توثق موضوعًا ثقافيًا أو تاريخيًا على الويب؟",
+    "title_en": "How to document a cultural or historical topic online",
+    "excerpt_ar": "اجمع المصادر والسياق ووجهات النظر قبل تحويل الموضوع إلى صفحة رقمية.",
+    "excerpt_en": "Gather sources and context before turning a topic into a web page.",
+    "body_ar": "حدد السؤال والفترة والمجتمع المعني، ثم اجمع مصادر متنوعة يمكن تتبعها. ابدأ بالمراجع الأصلية أو المؤسسات الموثوقة وميز بينها وبين التفسير اللاحق.\n\nضع الوقائع في سياقها ولا تقتطع عبارة لتأكيد استنتاج لا تدعمه. اذكر اختلاف الروايات أو حدود الأدلة عند وجودها، واستخدم لغة تحترم الأشخاص والثقافات.\n\nاربط المصادر بجمل الادعاءات التي تدعمها، واكتب تاريخ آخر مراجعة. إذا كانت المادة تحتاج إلى خبير أو شهادة مباشرة، وضح ذلك في الصفحة.",
+    "body_en": "Define the question, period, and community, then gather traceable sources. Begin with primary materials or trusted institutions and distinguish them from later interpretation.\n\nPut facts in context and do not extract a quote to support an unrelated conclusion. Note differing accounts or evidence limits, and use language that respects people and cultures.\n\nLink sources to the claims they support and state the last review date. If expertise or first-hand testimony is needed, make that clear.",
+    "tags": [
+      "ثقافة عربية",
+      "تاريخ",
+      "مصادر"
+    ],
+    "status": "published",
+    "related": [
+      "culture"
+    ]
+  },
+  {
+    "slug": "write-clear-arabic-web-copy",
+    "section": "culture",
+    "title_ar": "كيف تكتب نصًا عربيًا واضحًا للويب؟",
+    "title_en": "How to write clear Arabic web copy",
+    "excerpt_ar": "رتب الفكرة واستخدم عناوين دقيقة وفقرات تسهل قراءتها على الشاشة.",
+    "excerpt_en": "Organize ideas with precise headings and screen-friendly paragraphs.",
+    "body_ar": "ضع الفكرة الأهم في بداية الصفحة ثم أضف التفاصيل تدريجيًا. استخدم جملًا مباشرة، واشرح المصطلح عند ظهوره بدل افتراض معرفة القارئ به.\n\nاجعل كل فقرة تدور حول فكرة واحدة، واستخدم عناوين تصف ما يليها فعلًا. راجع اتجاه النص وعلامات الترقيم والروابط في واجهة RTL.\n\nاقرأ النص على الهاتف بصوت القارئ: هل يستطيع مسح العناوين وفهم الخطوة التالية؟ احذف التكرار، واحتفظ بالتفاصيل التي تساعد على الفهم أو اتخاذ إجراء.",
+    "body_en": "Put the main idea first and add detail gradually. Use direct sentences and explain terms when they appear instead of assuming prior knowledge.\n\nGive each paragraph one purpose and use headings that accurately describe what follows. Review text direction, punctuation, and links in an RTL interface.\n\nRead the page on a phone as a visitor: can you scan headings and find the next step? Remove repetition and keep details that aid understanding or action.",
+    "tags": [
+      "كتابة عربية",
+      "محتوى ويب",
+      "إمكانية الوصول"
+    ],
+    "status": "published",
+    "related": [
+      "culture"
+    ]
+  }
 ]
