@@ -1,3 +1,10 @@
+## 0.13.0
+
+- Expanded the bilingual library to 24 articles, with three articles in each of eight sections.
+- Added a complete article archive and connected article cards, section pages, and related articles.
+- Linked all eight sections in the shared footer and added every published page to the generated sitemap.
+- Corrected the homepage canonical URL and unified public page metadata and version labels.
+
 ## 0.11.0
 
 - Added detailed bilingual section introductions and content.
