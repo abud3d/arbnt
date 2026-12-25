@@ -1,0 +1,10 @@
+[
+  {"slug":"ai","name_ar":"الذكاء الاصطناعي","name_en":"AI & Agents","description_ar":"أدوات ووكلاء وأفكار المستقبل.","description_en":"Tools, agents, and future ideas.","status":"published"},
+  {"slug":"technology","name_ar":"التقنية والتطوير","name_en":"Technology & Development","description_ar":"ويب وبرمجة وحلول رقمية.","description_en":"Web, coding, and digital solutions.","status":"published"},
+  {"slug":"knowledge","name_ar":"المعرفة والموسوعة","name_en":"Knowledge & Encyclopedia","description_ar":"محتوى عربي موثوق ومترابط.","description_en":"Trusted, connected Arabic content.","status":"published"},
+  {"slug":"communities","name_ar":"المجتمعات والنقاشات","name_en":"Communities & Discussions","description_ar":"مساحات للحوار وتبادل الخبرة.","description_en":"Spaces for discussion and experience.","status":"published"},
+  {"slug":"business","name_ar":"الأعمال والاستثمار","name_en":"Business & Investment","description_ar":"أفكار ومشاريع ونمو رقمي.","description_en":"Ideas, projects, and digital growth.","status":"published"},
+  {"slug":"open-source","name_ar":"المصدر المفتوح","name_en":"Open Source","description_ar":"مشاريع وشيفرات ومعرفة مشتركة.","description_en":"Projects, code, and shared knowledge.","status":"published"},
+  {"slug":"arab-world","name_ar":"الدول العربية","name_en":"Arab Countries","description_ar":"دليل ومعلومات عن العالم العربي.","description_en":"A guide to the Arab world.","status":"published"},
+  {"slug":"culture","name_ar":"الثقافة واللغة","name_en":"Culture & Language","description_ar":"اللغة العربية والفنون والتاريخ.","description_en":"Arabic language, arts, and history.","status":"published"}
+]
