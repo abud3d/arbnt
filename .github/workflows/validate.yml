@@ -19,12 +19,17 @@ jobs:
       - name: JavaScript syntax checks
         run: |
           find . -type f -name '*.js' -not -path './.git/*' -print0 | xargs -0 -n1 node --check
-      - name: SEO foundation files
+      - name: SEO and content foundation
         run: |
           test -s robots.txt
           test -s sitemap.xml
+          test -s content/sections.json
+          test -s content/articles.json
+          test -s app/content.php
+          test -s app/seo.php
           grep -q 'Sitemap: https://arbnt.com/sitemap.xml' robots.txt
           grep -q 'https://arbnt.com/' sitemap.xml
+          php -r 'json_decode(file_get_contents("content/sections.json"), true, 512, JSON_THROW_ON_ERROR); json_decode(file_get_contents("content/articles.json"), true, 512, JSON_THROW_ON_ERROR);'
       - name: Essential files
         run: |
           test -f index.html
