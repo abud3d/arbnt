@@ -30,6 +30,10 @@ jobs:
           test -s app/site-shell.php
           test -s section.php
           test -s sitemap.php
+          test -s about.php
+          test -s contact.php
+          test -s privacy.php
+          test -s terms.php
           test -s article.php
           grep -q 'Sitemap: https://arbnt.com/sitemap.xml' robots.txt
           grep -q 'https://arbnt.com/' sitemap.xml
