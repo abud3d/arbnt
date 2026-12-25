@@ -35,9 +35,13 @@ jobs:
           test -s privacy.php
           test -s terms.php
           test -s article.php
-          grep -q 'Sitemap: https://arbnt.com/sitemap.xml' robots.txt
+          test -s articles.php
+          grep -q 'https://arbnt.com/sitemap.php' sitemap.xml
           grep -q 'https://arbnt.com/' sitemap.xml
           php -r '$a=json_decode(file_get_contents("content/articles.json"), true, 512, JSON_THROW_ON_ERROR); foreach($a as $item){if(empty($item["body_ar"])||empty($item["body_en"])||empty($item["tags"])) exit(1);} $s=json_decode(file_get_contents("content/sections.json"), true, 512, JSON_THROW_ON_ERROR); foreach($s as $item){if(empty($item["intro_ar"])||empty($item["intro_en"])||empty($item["keywords_ar"])||empty($item["faqs_ar"])) exit(1);}'
+          php -r '$a=json_decode(file_get_contents("content/articles.json"), true, 512, JSON_THROW_ON_ERROR); $s=json_decode(file_get_contents("content/sections.json"), true, 512, JSON_THROW_ON_ERROR); if(count($s)!==8||count($a)!==24) exit(1); $counts=[]; $slugs=[]; foreach($a as $item){if(empty($item["body_ar"])||empty($item["body_en"])||empty($item["tags"])||empty($item["excerpt_ar"])||empty($item["excerpt_en"])) exit(1); if(isset($slugs[$item["slug"]])) exit(1); $slugs[$item["slug"]]=true; $counts[$item["section"]]=($counts[$item["section"]]??0)+1;} foreach($s as $item){if(empty($item["intro_ar"])||empty($item["intro_en"])||empty($item["keywords_ar"])||empty($item["faqs_ar"])||($counts[$item["slug"]]??0)!==3) exit(1);}'
+          test "$(php sitemap.php | grep -o '<url>' | wc -l)" -ge 70
+          grep -q 'v0.13.0' app/site-shell.php
       - name: Essential files
         run: |
           test -f index.html
