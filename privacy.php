@@ -11,4 +11,4 @@ $other=$lang==='en'?'ar':'en';
 echo '<p class="muted"><a href="privacy.php?lang='.$other.'">'.($lang==='en'?'العربية':'English').'</a> · <a href="index.html">'.($lang==='en'?'Home':'الرئيسية').'</a></p><article class="card"><h1>'.arbnt_escape($title).'</h1><p class="muted">'.arbnt_escape($description).'</p>';
 foreach($paragraphs as $i=>$paragraph){echo '<section><h2>'.($lang==='en'?'Details':'التفاصيل').' '.($i+1).'</h2><p>'.arbnt_escape($paragraph).'</p></section>';}
 echo '<p><a href="section.php?slug=ai&lang='.$lang.'">'.($lang==='en'?'Explore AI':'استكشف الذكاء الاصطناعي').'</a> · <a href="section.php?slug=technology&lang='.$lang.'">'.($lang==='en'?'Technology':'التقنية').'</a> · <a href="section.php?slug=knowledge&lang='.$lang.'">'.($lang==='en'?'Knowledge':'المعرفة').'</a></p></article>';
-arbnt_shell_end();
+arbnt_shell_end($lang);
