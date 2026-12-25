@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /install.php
+Disallow: /setup.php
+Disallow: /recover.php
+Disallow: /api/
+Disallow: /storage/
+
+Sitemap: https://arbnt.com/sitemap.xml
