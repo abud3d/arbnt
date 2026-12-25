@@ -1,3 +1,7 @@
+## 0.7.2
+
+- Corrected the linked attribution to «تطوير تقانة» at tqanh.com.
+
 ## 0.7.1
 
 - Updated the footer attribution to linked «تطوير تقامة» at tqanh.com.
