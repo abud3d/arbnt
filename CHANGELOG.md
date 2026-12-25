@@ -1,3 +1,9 @@
+## 0.8.1
+
+- Added bilingual alternate links to rendered section and article pages.
+- Added a shared JSON-LD website block and updated the shared shell version.
+- Added language switching links on content pages.
+
 ## 0.8.0
 
 - Added a dynamic sitemap generated from published sections and articles.
