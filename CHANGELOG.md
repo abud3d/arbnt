@@ -1,3 +1,9 @@
+## 0.9.0
+
+- Added short bilingual article bodies and tags.
+- Added smart related-article links using sections and shared tags.
+- Article pages now render readable content instead of placeholder text.
+
 ## 0.8.1
 
 - Added bilingual alternate links to rendered section and article pages.
