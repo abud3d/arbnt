@@ -1,3 +1,9 @@
+## 0.11.0
+
+- Added detailed bilingual section introductions and content.
+- Added natural section keywords and FAQs.
+- Added article lists and internal links to every section page.
+
 ## 0.10.0
 
 - Added public pages: About, Contact, Privacy, and Terms.
