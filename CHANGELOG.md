@@ -1,3 +1,8 @@
+## 0.14.0
+
+- Make sitemap.xml directly list the full bilingual page set instead of only pointing to a secondary sitemap.
+- Add a validation check that sitemap.xml contains all 77 expected URLs.
+
 ## 0.13.0
 
 - Expanded the bilingual library to 24 articles, with three articles in each of eight sections.
