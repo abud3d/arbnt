@@ -1,0 +1,9 @@
+<?php
+declare(strict_types=1);
+require __DIR__.'/app/content.php';require __DIR__.'/app/seo.php';require __DIR__.'/app/site-shell.php';
+$slug=strtolower(trim((string)($_GET['slug']??'')));$lang=($_GET['lang']??'ar')==='en'?'en':'ar';$article=arbnt_by_slug('articles',$slug);
+if(!$article){http_response_code(404);$article=['slug'=>'not-found','section'=>'','title_ar'=>'المقال غير موجود','title_en'=>'Article not found','excerpt_ar'=>'تعذر العثور على هذا المقال.','excerpt_en'=>'This article could not be found.','related'=>[]];}
+$title=arbnt_locale_value($article,'title',$lang);$excerpt=arbnt_locale_value($article,'excerpt',$lang);$section=arbnt_by_slug('sections',(string)($article['section']??''));$related=array_values(array_filter(arbnt_published('articles'),static fn(array $a):bool=>($a['slug']??'')!==($article['slug']??'')&&in_array($a['section']??'',(array)($article['related']??[]),true)));
+$seo=arbnt_seo(['title'=>$title.' | عرب نت','description'=>$excerpt,'url'=>'https://arbnt.com/article.php?slug='.rawurlencode($slug).'&lang='.$lang]);arbnt_shell_start($seo,$lang);
+echo '<p class="muted"><a href="index.html">عرب نت</a> / '.arbnt_escape($title).'</p><article class="card"><h1>'.arbnt_escape($title).'</h1><p class="muted">'.arbnt_escape($excerpt).'</p><p>'.($lang==='en'?'This article is part of the ArabNT content foundation and will be expanded in the editorial phase.':'هذا المقال جزء من أساس محتوى عرب نت وسيتم توسيعه في المرحلة التحريرية.').'</p><h2>'.($lang==='en'?'Related articles':'مقالات ذات صلة').'</h2><div class="grid">';
+foreach($related as $item)echo '<a class="card" href="article.php?slug='.rawurlencode((string)$item['slug']).'&lang='.$lang.'"><strong>'.arbnt_escape(arbnt_locale_value($item,'title',$lang)).'</strong></a>';echo '</div></article>';arbnt_shell_end();
