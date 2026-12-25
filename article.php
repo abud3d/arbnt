@@ -6,7 +6,13 @@ if(!$article){http_response_code(404);$article=['slug'=>'not-found','section'=>'
 $title=arbnt_locale_value($article,'title',$lang); $excerpt=arbnt_locale_value($article,'excerpt',$lang); $body=arbnt_locale_value($article,'body',$lang); $section=arbnt_by_slug('sections',(string)($article['section']??''));
 $related=array_values(array_filter(arbnt_published('articles'),static function(array $a)use($article):bool{if(($a['slug']??'')===($article['slug']??''))return false; if(in_array($a['section']??'',(array)($article['related']??[]),true))return true; return (bool)array_intersect((array)($a['tags']??[]),(array)($article['tags']??[]));}));
 $seo=arbnt_seo(['title'=>$title.' | عرب نت','description'=>$excerpt,'url'=>'https://arbnt.com/article.php?slug='.rawurlencode($slug).'&lang='.$lang]); arbnt_shell_start($seo,$lang);
-$other=$lang==='en'?'ar':'en'; echo '<p><a href="article.php?slug='.rawurlencode($slug).'&lang='.$other.'">'.($lang==='en'?'العربية':'English').'</a></p>';
+$other=$lang==='en'?'ar':'en';
+$articleSchema=['@context'=>'https://schema.org','@type'=>'Article','headline'=>$title,'description'=>$excerpt,'inLanguage'=>$lang,'mainEntityOfPage'=>$seo['canonical']??'https://arbnt.com/','author'=>['@type'=>'Organization','name'=>'عرب نت'],'publisher'=>['@type'=>'Organization','name'=>'عرب نت'],'keywords'=>implode(', ',(array)($article['tags']??[]))];
+$crumbItems=[['@type'=>'ListItem','position'=>1,'name'=>$lang==='en'?'Home':'الرئيسية','item'=>'https://arbnt.com/']];
+if($section)$crumbItems[]=['@type'=>'ListItem','position'=>2,'name'=>arbnt_locale_value($section,'name',$lang),'item'=>'https://arbnt.com/section.php?slug='.rawurlencode((string)$section['slug']).'&lang='.$lang];
+$crumbItems[]=['@type'=>'ListItem','position'=>count($crumbItems)+1,'name'=>$title,'item'=>$seo['canonical']];
+echo '<script type="application/ld+json">'.arbnt_jsonld($articleSchema).'</script><script type="application/ld+json">'.arbnt_jsonld(['@context'=>'https://schema.org','@type'=>'BreadcrumbList','itemListElement'=>$crumbItems]).'</script>';
+echo '<p><a href="article.php?slug='.rawurlencode($slug).'&lang='.$other.'">'.($lang==='en'?'العربية':'English').'</a></p>';
 echo '<p class="muted"><a href="index.html">عرب نت</a> / '.($section?'<a href="section.php?slug='.rawurlencode((string)$section['slug']).'&lang='.$lang.'">'.arbnt_escape(arbnt_locale_value($section,'name',$lang)).'</a> / ':'').arbnt_escape($title).'</p>';
 echo '<article class="card"><h1>'.arbnt_escape($title).'</h1><p class="muted">'.arbnt_escape($excerpt).'</p><div>'.nl2br(arbnt_escape($body)).'</div>';
 if(!empty($article['tags'])){echo '<p>';foreach((array)$article['tags'] as $tag)echo '<span class="muted">#'.arbnt_escape((string)$tag).' </span>';echo '</p>';}
