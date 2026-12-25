@@ -1,3 +1,9 @@
+## 0.10.0
+
+- Added public pages: About, Contact, Privacy, and Terms.
+- Linked public pages from the shared footer.
+- Added the pages to the dynamic sitemap.
+
 ## 0.9.0
 
 - Added short bilingual article bodies and tags.
