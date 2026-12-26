@@ -4,7 +4,7 @@ require __DIR__.'/app/content.php'; require __DIR__.'/app/seo.php'; require __DI
 $lang=($_GET['lang']??'ar')==='en'?'en':'ar';
 $title=$lang==='en'?'Articles and guides':'المقالات والأدلة';
 $description=$lang==='en'?'Bilingual articles across AI, technology, knowledge, communities, business, open source, Arab countries, and culture.':'مقالات عربية وإنجليزية مترابطة في الذكاء الاصطناعي والتقنية والمعرفة والمجتمعات والأعمال والمصدر المفتوح والدول العربية والثقافة.';
-$seo=arbnt_seo(['title'=>$title.' | عرب نت','description'=>$description,'url'=>'https://arbnt.com/articles.php?lang='.$lang]);
+$seo=arbnt_seo(['title'=>$title.' | عرب نت','description'=>$description,'url'=>'https://arabnt.com/articles.php?lang='.$lang]);
 $articles=arbnt_published('articles'); $sections=arbnt_published('sections');
 arbnt_shell_start($seo,$lang);
 echo '<p class="muted"><a href="index.html">'.($lang==='en'?'Home':'الرئيسية').'</a> / '.arbnt_escape($title).'</p><section class="card"><h1>'.arbnt_escape($title).'</h1><p>'.arbnt_escape($description).'</p><p>'.($lang==='en'?'Browse each topic or open a guide. Every article links back to its section and related reading.':'تصفح الأقسام أو افتح دليلًا. يرتبط كل مقال بقسمه وبمقالات تكمّل موضوعه.').'</p><p>';

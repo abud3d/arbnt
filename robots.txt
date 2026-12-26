@@ -7,4 +7,6 @@ Disallow: /recover.php
 Disallow: /api/
 Disallow: /storage/
 
-Sitemap: https://arbnt.com/sitemap.xml
+Sitemap: https://arabnt.com/sitemap.xml
+Sitemap: https://arabnt.com/sitemap-ar.xml
+Sitemap: https://arabnt.com/sitemap-en.xml

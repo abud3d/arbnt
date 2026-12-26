@@ -5,7 +5,7 @@ function arbnt_seo(array $data): array {
     $site = (string) ($data['site_name'] ?? 'عرب نت | ARBNT');
     $title = trim((string) ($data['title'] ?? $site));
     $description = trim((string) ($data['description'] ?? 'الشبكة العربية للمعرفة والتقنية والمجتمعات.'));
-    $url = trim((string) ($data['url'] ?? 'https://arbnt.com/'));
+    $url = trim((string) ($data['url'] ?? 'https://arabnt.com/'));
     return [
         'title' => $title,
         'description' => $description,

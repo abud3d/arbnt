@@ -1,0 +1,1 @@
+try{if(localStorage.getItem('arbnt-theme')==='dark')document.documentElement.classList.add('dark')}catch(e){};function toggleTheme(){document.documentElement.classList.toggle('dark');try{localStorage.setItem('arbnt-theme',document.documentElement.classList.contains('dark')?'dark':'light')}catch(e){}}

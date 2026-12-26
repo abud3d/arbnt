@@ -49,6 +49,12 @@
 
 # Changelog
 
+## 0.15.0
+- Added bilingual static country and city pages with GeoNames and World Bank attribution.
+- Added country population details, matched city administrative areas, AR favicon, and geographic sitemaps.
+- Preserved legacy city URLs and marked approximate GeoLite coordinates.
+
+
 ## 0.7.0
 
 - Added bilingual sections and articles.
